@@ -7,7 +7,7 @@ Welcome to the [Firebase-Location-Emulation-MandP-subproject](https://github.com
 * [Lucinski, Maciej](https://github.com/Vyvr)
 * [Shevchuk, Denis](https://github.com/WashingtonD)
 
-### 1.2. Osoby odpowiedzialne za ta czesc porjektu
+### 1.2. Osoby odpowiedzialne za ta czesc projektu
 * [Kaszuba-Galka, Szymon](https://github.com/Szymonexis) (leader)
 * [Lucinski, Maciej](https://github.com/Vyvr)
 
