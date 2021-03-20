@@ -1,1 +1,1 @@
-Made by Szymon 
+Made by Szymon Kaszuba-Galka & Maciej Lucinski
