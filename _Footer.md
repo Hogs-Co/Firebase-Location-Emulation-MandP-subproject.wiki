@@ -1,1 +1,1 @@
-Wiki and it's project made by Szymon Kaszuba-Galka & Maciej Lucinski
+Wiki and it's project made by [Szymon Kaszuba-Galka](https://github.com/Szymonexis) & [Maciej Lucinski](https://github.com/Vyvr)
