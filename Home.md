@@ -26,5 +26,5 @@ Android Studio
 Kotlin(mobilna) lub Python(Desktop), Firebase
 
 ## 5. Opis projektu
-> bekka <
+> bekka >
 ale smieszne
