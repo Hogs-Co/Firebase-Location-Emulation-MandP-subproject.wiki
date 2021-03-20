@@ -21,10 +21,10 @@ Desktop lub Mobile - decyzja do podjecia
 ## 4. Rozwiazania programistyczne
 
 ### 4.1. Srodowiska
-Android Studio
+Android Studio (mobile) lub PyCharm (desktop)
 
 ### 4.2. Jezyki, technologie
-Kotlin(mobilna) lub Python(Desktop), Firebase
+Kotlin (mobilna) lub Python (desktop), Firebase
 
 ## 5. Opis projektu
 Aplikacja srodowiska testowego bedzie dostarczac funkcjonalosci testowe dla funkcji zawartych w glownej czesci projektu tj. aplikacji Meet'n'Party https://github.com/Hogs-Co/Kotlin-Meet-and-Party (nazwa moze ulec zmianie).
@@ -36,7 +36,7 @@ Aplikacja bedzie tworzyc i wykorzystywac w celach testowania obiekty nazywane Pr
 Format "xxxx" gdzie "x" to cyfra z zakresu [0 - 9]
 
 #### 2. Symulowany wiek
-Postaci 4 bucketow o zakresach:
+W postaci 4 bucketow o zakresach:
 * bucket 1: 18 - 25 lat
 * bucket 2: 25 - 35 lat
 * bucket 3: 35 - 45 lat
@@ -46,7 +46,7 @@ Postaci 4 bucketow o zakresach:
 3 lub 4 tagi na raz losowane z poli tagow (wstepnie pola nie przekroczy 200)
 
 #### 4. Lokalizacja
-Zbior danych z urzadzen geolokalizacyjnych (glownie czujnik gps, mozliwe uzycie bluetooth i polaczenia wifi) do okreslenia pozycji uztykownika
+Zbior danych z urzadzen geolokalizacyjnych (glownie czujnik gps, mozliwe uzycie bluetooth (krotki zasieg) i polaczenia wifi (sredni zasieg)) do okreslenia pozycji uztykownika
 
 #### 5. Promien wyszukiwania
 Fizyczny promien wyrazany w metrach gdzie punkt poczatkowy promienia to aktualna lokalizacja uzytkownika.
@@ -67,9 +67,17 @@ Generowanie profili o nastepnym dostepnym numerze nazwy profilu, wylosowanych ta
 Najpierw dochodzi do znalezienia opytmalnej sciezki przez algorytm szukajacy sciezek dla punktu startowego i koncowego. Nastepnie dochodzi do symulacji poruszania sie uzytkownika po wybranej sciezce z okresolna predkoscia. Predkosc wachac sie miedzy wartosciami 5 km/h a 10 km/h (zakladamy ze nasi uzytkownicy chodza jednostajnym tempem). Mozliwe ze dojdzie do zmain w projekcie i dodamy dynamiczne zmienianie promienia, predkosci oraz tagow w trakcie symulowania podrozy po sciezce (time will tell)
 
 #### 3. GUI oraz logowanie i wizualizacja wynikow testu w czasie rzeczywistym
-GUI aplikacji bedzie dostarczac dostep do wyznaczania pozycji startowych zmieniania parametrow poszczegolnych klientow wygenerowanych przez funkcje generujaca oraz zmiany parametrow domyslnych tych funckji. W momencie rozpoczecia symulacji GUI pozwoli sledzic wszyskie lub wybrane profile na mapie wraz z wyswietlaniem takich elementow jak promien interakcji, ktore profile sie nawzajem widza, jakich tagow uzywaja, ich predkosc i ich dokladna aktualna lokalizacja (potrzebny color-coding). Aby doszlo do znalezienia sie dwoch profili promien profilu 0001 musi pokrywac sie z lokalizacja profilu 0002 i vice versa.
+GUI aplikacji bedzie dostarczac dostep do wyznaczania pozycji startowych zmieniania parametrow poszczegolnych klientow wygenerowanych przez funkcje generujaca oraz zmiany parametrow domyslnych tych funckji. W momencie rozpoczecia symulacji GUI pozwoli sledzic wszyskie lub wybrane profile na mapie wraz z wyswietlaniem takich elementow jak:
+* promien interakcji
+* ktore profile sie nawzajem widza
+* jakich tagow uzywaja
+* ich predkosc
+* ich dokladna aktualna lokalizacja (potrzebny color-coding)
+Aby doszlo do znalezienia sie dwoch profili promien profilu 0001 musi pokrywac sie z lokalizacja profilu 0002 i vice versa.
 ***
-Test dobiego konca kiedy wszystkie profile przebyly swoje sciezki i osiagnely punkt koncowy lub w momencie odebrania syngalu stop-test z poziomu GUI. Po zakonczeniu testu wszystkie informacje o poszczegolnych klientach zostaja zapisane do plikow .log, a wiec kazdy klient o nazwie "xxxx" tworzy swoj wlasny plik o nazwie xxxx.log a w nim mozna znalezc informacje:
+
+Test dobiego konca kiedy wszystkie profile przebyly swoje sciezki i osiagnely punkt koncowy lub w momencie odebrania syngalu stop-test z poziomu GUI. Po zakonczeniu testu wszystkie informacje o poszczegolnych klientach zostaja zapisane do plikow .log, a wiec kazdy klient o nazwie "xxxx" tworzy swoj wlasny plik o nazwie "xxxx.log" a w nim mozna znalezc informacje:
+
 ##### Podstawowe
 * o nazwie profilu
 * uzytych tagach
@@ -77,6 +85,7 @@ Test dobiego konca kiedy wszystkie profile przebyly swoje sciezki i osiagnely pu
 * wieku
 * punkcie startowym
 * punkcie koncowym
+
 ##### Zaawansowane
 * wszystkich interwalach 10 sekundowych w ktorych profil mial dostep do innych profili wraz z nazwami tych profili oraz ich danymi podstawowymi
 * czasie podrozy i ilosci interwalow 10 sekundowych w ktorych nie doszlo do interkacji w raz z powodem (niekompatybilne tagi czy brak profili w promienu szukania badz inne informacje - wraz z developementem okaze sie co jest potrzebne)
@@ -98,16 +107,16 @@ Welcome to the Firebase-Location-Emulation-MandP-subproject wiki!
 ## 2. Topics of the project
 Creating a test environment application that emulates customers for the Meet'and'Party application contained in https://github.com/Hogs-Co/Kotlin-Meet-and-Party (the name may change).
 
-## 3. Type of application
+## 3. Application type
 Desktop or Mobile - the decision to be made
 
 ## 4. Programming solutions
 
-### 4.1. The environment
-Android Studio
+### 4.1. Environments
+Android Studio(mobile) or PyCharm(desktop)
 
 ### 4.2. Languages, technologies
-Kotlin (mobile) or Python (Desktop), Firebase
+Kotlin (mobile) or Python (desktop), Firebase
 
 ## 5. Project description
 The test environment application will provide test functionalities for the functions included in the main part of the project, i.e. the Meet'n'Party application https://github.com/Hogs-Co/Kotlin-Meet-and-Party (the name may change).
@@ -119,17 +128,17 @@ The application will create and use objects called Profiles for testing purposes
 Format "xxxx" where "x" is a digit from the range [0 - 9]
 
 #### 2. Simulated age
-4 bucket characters with ranges:
+4 buckets with ranges:
 * bucket 1: 18 - 25 years
 * bucket 2: 25 - 35 years
 * bucket 3: 35 - 45 years
 * bucket 4: 45 - 150 years (people do not live more than 150 years)
 
 #### 3. Tags used
-3 or 4 tags at once drawn from poly tags (initially the fields will not exceed 200)
+3 or 4 tags randomly picked from a pool of avalible tags (initially the pool will not exceed 200 in size)
 
 #### 4. Location
-Data collection from geolocation devices (mainly GPS sensor, possible use of bluetooth and wifi connection) to determine the position of the reporter
+Data collection from geolocating devices (mainly GPS sensor, possible use of bluetooth (close range) and wifi connection (medium range)) to determine the position of the profile
 
 #### 5. Search Ray
 The physical radius expressed in meters where the starting point of the radius is the user's current location.
@@ -144,18 +153,25 @@ Radius buckets (max value to be determined):
 ### 5.2. Functionalities
 
 #### 1. Automatic profile generation
-Generating profiles with the next available number of the profile name, randomly selected tags (3 - 4 tags of interests + 2 age tags), selected age and generating a starting and ending point from the database of available points for the algorithm of finding a path on the map
+Generating profiles with the next available number of the profile name, randomly selected tags (3 - 4 tags of interests + 2 age tags), selected age and generating a starting and ending point from the database of available points for the path-finding algorithm
 
 #### 2. Determining the path and smooth simulation of the path along the path with randomly selected speed
-First, an optimal path is found by the path search algorithm for the start and end points. Then, the user's movement along the selected path is simulated at a certain speed. Speeds vary between 5 km / h and 10 km / h (we assume our users walk at a steady pace). It is possible that the project will be changed and we will add dynamic changes to the radius, speed and tags while simulating a journey along the path (time will tell)
+First, an optimal path is found by the path-finding algorithm for the start and end points. Then, the user's movement along the selected path is simulated at a certain speed. Speeds vary between 5 kph and 10 kph (we assume our users walk at a steady pace). It is possible that the project will be changed and we will add dynamic changes to the radius, speed and tags while simulating a journey along the path (time will tell)
 
 #### 3. GUI, logging and visualization of test results in real time
-The application GUI will provide access to set the starting positions for changing the parameters of individual clients generated by the generator function and changing the default parameters of these functions. At the start of the simulation, the GUI will allow you to track all or selected profiles on the map along with displaying such elements as the interaction radius, which profiles can see each other, what tags they use, their speed and their exact current location (color-coding needed). For two profiles to match, the radius of the 0001 profile must coincide with the location of the 0002 profile and vice versa.
+The GUI of the app will provide access to set the starting positions, changing the parameters of individual profiles generated by the generator function and changing the default parameters of these functions. At the start of the simulation, the GUI will allow you to track all or selected profiles on the map along with displaying such elements as:
+* the interaction radius
+* which profiles can see each other
+* what tags they use
+* their speed
+* their exact current location (color-coding needed)
+For two profiles to match, the radius of the 0001 profile must coincide with the location of the 0002 profile and vice versa.
 ***
-The test ends when all profiles have completed their paths and have reached the end point or when the stop-test signal is received from the GUI. After completing the test, all information about individual clients is saved to .log files, so each client named "xxxx" creates its own file called xxxx.log and you can find information in it:
+
+The test ends when all profiles have completed their paths and have reached the end point or when the stop-test signal is received from the GUI. After completing the test, all information about individual clients is saved to .log files, so each profile named "xxxx" creates its own file called "xxxx.log" and you can find information in it is:
 
 ##### Basic
-* with the name of the profile
+* the name of the profile
 * tags used
 * speed
 * age
