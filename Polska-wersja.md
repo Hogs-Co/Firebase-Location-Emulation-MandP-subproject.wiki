@@ -1,4 +1,3 @@
-# Wersja Polska
 Welcome to the Firebase-Location-Emulation-MandP-subproject wiki!
 
 ## 1. Sklad grupy
