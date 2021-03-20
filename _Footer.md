@@ -1,1 +1,1 @@
-Wiki and its projcet made by Szymon Kaszuba-Galka & Maciej Lucinski
+Wiki and it's project made by Szymon Kaszuba-Galka & Maciej Lucinski
