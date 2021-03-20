@@ -1,12 +1,13 @@
 Welcome to the Firebase-Location-Emulation-MandP-subproject wiki!
 
-## 1.1. Sklad grupy:
+## 1. Sklad grupy
+### 1.1. Caly projekt
      - Gorski, Bartosz
      - Kaszuba-Galka, Szymon
      - Lucinski, Maciej
      - Shevchuk, Denis
 
-## 1.2. Osoby odpowiedzialne za ta czesc porjektu:
+### 1.2. Osoby odpowiedzialne za ta czesc porjektu
      - Kaszuba-Galka, Szymon (leader)
      - Lucinski, Maciej
 
@@ -16,7 +17,12 @@ Stworzenie aplikacji srodowiska testowego, ktora emuluje klientow dla apliakcji 
 ## 3. Rodzaj aplikacji
 Desktop lub Mobile - decyzja do podjecia
 
-## 4. Jezyki i technologie (wiecej moze sie pojawic wraz z developementem)
+## 4. Rozwiazania programistyczne
+
+### 4.1. Srodowiska
+Android Studio
+
+### 4.2. Jezyki, technologie
 Kotlin, Firebase
 
-## 5. Opis projektu (do zrobienia)
+## 5. Opis projektu 
