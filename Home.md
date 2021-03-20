@@ -23,6 +23,8 @@ Desktop lub Mobile - decyzja do podjecia
 Android Studio
 
 ### 4.2. Jezyki, technologie
-Kotlin, Firebase
+Kotlin(mobilna) lub Python(Desktop), Firebase
 
-## 5. Opis projektu 
+## 5. Opis projektu
+> bekka
+ale smieszne
