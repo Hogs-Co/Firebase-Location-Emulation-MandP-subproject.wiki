@@ -1,1 +1,1 @@
-Made by Szymon Kaszuba-Galka & Maciej Lucinski
+Wiki and its projcet made by Szymon Kaszuba-Galka & Maciej Lucinski
