@@ -2,14 +2,14 @@ Welcome to the [Firebase-Location-Emulation-MandP-subproject](https://github.com
 
 ## 1. Composition of the group
 ### 1.1. The whole project
-     - [Gorski, Bartosz](https://github.com/DrGass)
-     - [Kaszuba-Galka, Szymon](https://github.com/Szymonexis)
-     - [Lucinski, Maciej](https://github.com/Vyvr)
-     - [Shevchuk, Denis](https://github.com/WashingtonD)
+* [Gorski, Bartosz](https://github.com/DrGass)
+* [Kaszuba-Galka, Szymon](https://github.com/Szymonexis)
+* [Lucinski, Maciej](https://github.com/Vyvr)
+* [Shevchuk, Denis](https://github.com/WashingtonD)
 
 ### 1.2. Responsible for this part of the project
-     - [Kaszuba-Galka, Szymon](https://github.com/Szymonexis) (leader)
-     - [Lucinski, Maciej](https://github.com/Vyvr)
+* [Kaszuba-Galka, Szymon](https://github.com/Szymonexis) (leader)
+* [Lucinski, Maciej](https://github.com/Vyvr)
 
 ## 2. Topics of the project
 Creating a test environment application that emulates customers for the Meet'and'Party application contained in https://github.com/Hogs-Co/Kotlin-Meet-and-Party (the name may change).
