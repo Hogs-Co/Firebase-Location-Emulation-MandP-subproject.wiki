@@ -1,4 +1,4 @@
-Welcome to the [Firebase-Location-Emulation-MandP-subproject](https://github.com/Hogs-Co/Firebase-Location-Emulation-MandP-subproject) [wiki](https://github.com/Hogs-Co/Firebase-Location-Emulation-MandP-subproject/wiki)!
+Witaj w [wiki](https://github.com/Hogs-Co/Firebase-Location-Emulation-MandP-subproject/wiki) projektu [Firebase-Location-Emulation-MandP-subproject](https://github.com/Hogs-Co/Firebase-Location-Emulation-MandP-subproject)!
 
 ## 1. Sklad grupy
 ### 1.1. Caly projekt
